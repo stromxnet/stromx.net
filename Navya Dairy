@@ -1,0 +1,80 @@
+NAVYA DAIRY
+Smart Dairy Management App — Requirement / Prompt Document
+General Requirements (Sabhi Navigation Mein Common)
+GApp App Store aur Play Store dono ke liye ban-ni chahiye (iOS + Android dono support).
+GHar navigation/section mein Print ka feature hona chahiye – Bluetooth ke zariye kisi bhi printer se
+connect ho sake.
+GApp Online aur Offline dono medium mein kaam kare (offline data save ho aur online aane par
+sync ho).
+GSensitive settings (jaise rate update, ads, product add karna) ka access sirf Admin ke paas ho.
+GTheme/Logo: Green color theme, 'ND' logo (cow + leaf design) – reference image ke anusar (design
+pack mein attached).
+1. Login / Splash Screen
+GApp mein Email dwara Login ho.
+GTerms & Conditions ka auto-verification ho.
+GLoading/Splash Screen: Green background, 'ND' logo (cow + leaf), 'NAVYA DAIRY' text, 'SMART
+DAIRY MANAGEMENT' tagline, neeche milk-splash design, 'Loading...' text ke saath progress bar
+(reference image ke anusar).
+2. Home Screen / Ads
+GApp open hone ke time par Ads dikhayi de.
+GOwner apne according sponsor ke ads laga sake (customizable ad slot – Admin access).
+GAd ko cancel/close karne ke liye upar cross (X) mark ho.
+GDashboard mein: Today Overview (Milk Collection, Total Income, Pending Udhaar), Quick Actions
+(Customers, Entries, Bills, Reports), Recent Entries list.
+3. Customers Section (Members)
+Naya member add karne ka option ho. Customer par click karne par uski poori details khule:
+GSabhi milk details
+GWeekly data report
+GAverage Fat %
+GAverage SNF %
+GTotal milk – type-wise (Buffalo & Cow alag-alag)
+GCustomer code number
+GMorning / Evening section
+GWeekly receipt record
+GPrint option
+GShare option
+GAlert option
+4. New Milk Entry Section
+GSabse upar Morning / Evening selection option.
+GDate field.
+GCustomer ka code number ya naam daalte hi customer ka naam/details auto show ho.
+GQuantity (Ltr) aur Fat % input.
+GFat % aur SNF % online medium se official/live data se auto-update ho.
+GCow aur Buffalo ke liye alag-alag rate set auto-determine ho (milk type detect karke).
+GRate/Ltr aur Total Amount neeche auto-calculate ho.
+GPayment Type: Cash / Online / Udhaar.
+GNotes (Optional) field.
+GPrint option – ek se zyada (multiple) prints nikalne ka option, kitne print chahiye wo select kar sake.
+GSave option – data save ho jaaye.
+5. Product / Store Section
+Owner apne according koi bhi item sell kar sakta hai. Product add karte waqt:
+GProduct ki photo daalne ka option
+GProduct ki price daalne ka option
+GProduct ka description
+GLogon dwara 5-star rating dene ka option
+6. Report / Bill Section
+GCustomer ka unique number aur naam.
+GCustomer ki weekly milk activity: Fat, Total Milk, SNF, Total Amount.
+GDirect Share option – seedha WhatsApp par receipt message send ho sake.
+GPrint option.
+GLast 1 saal ya usse zyada purana data bhi dekh sakein (history/records).
+GYe sara data Email se connect ho (backup/access ke liye).
+GReport filters: Daily / Weekly / Monthly / Custom.
+GSummary cards: Total Milk, Total Income, Collected Amount, Pending Udhaar.
+GMilk Collection Chart (graph view).
+7. Settings Section
+GProfile option – user ko uska Unique Code mile.
+GDark Mode feature.
+GDairy-related latest news dekhne ka option – iska popup Home Screen/window par bhi aaye.
+GMulti-language support – language select karne ka option (region ke according available
+languages).
+GAdmin ki Privacy & Policy (sabse niche).
+GLogout option.
+Bottom Navigation (Reference)
+Note: Design theme, logo (ND – cow + leaf, green colour palette) aur screen layouts reference ke liye attach kiye
+gaye images ke anusar rakhe jayein (Splash Screen, Home Dashboard, Customers List, New Milk Entry,
+Bill/Receipt, Reports).
+Home
+Customers
++ (New Entry)
+Reports
